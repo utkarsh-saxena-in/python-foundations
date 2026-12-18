@@ -70,7 +70,8 @@ I'm a first-year B.Tech student specializing in **Data Science and Artificial In
 
 I'm currently strengthening my programming foundations while working toward a career in AI and Machine Learning.
 
-**GitHub:** [@utkarsh-saxena-in](https://github.com/utkarsh-saxena-in)
+- **GitHub:** [@utkarsh-saxena-in](https://github.com/utkarsh-saxena-in)
+- **LinkedIn:** [Utkarsh Saxena](https://www.linkedin.com/in/utkarsh-saxena-in/)
 
 ---
 
